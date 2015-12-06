@@ -6,3 +6,4 @@ Some free resources from around the web for doing spatial audio:
 + [MIAP](http://www.zacharyseldess.com/miap/) - Max/MSP objects, not really spatial audio per se but pretty cool. More spatial parameter space exploration, though binaural example is in the pack.
 + [Octogris](https://code.google.com/p/octogris/) - OSX DAW 8 channel spatialisation plugin
 + [Spatium](http://spatium.ruipenha.pt/) - Plugin (AU), Max/MSP, Standalones (OSX). Modular open source software tools for sound spatialization: renderers, interfaces, plugins, objects. Got some nice processing based physic interactions for spatial control.
++ [ambiX](https://www.matthiaskronlachner.com/?p=2015) Ambisonics spatialisation Plugin compatible with Reaper, Ardour, MaxMSP, Bidule or as standalone applications with Jack. Ales is exploring its usability on Reaper.
