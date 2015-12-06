@@ -10,3 +10,5 @@ Some free resources from around the web for doing spatial audio:
 + [HOA](http://www.mshparisnord.fr/hoalibrary/en/) - Higher Order Ambisonics (HOA) resources for [Pure Data](http://www.mshparisnord.fr/hoalibrary/en/downloads/puredata/) and [Max](http://www.mshparisnord.fr/hoalibrary/en/downloads/max/) from Paris Nord university. 
 + [ATK](http://www.ambisonictoolkit.net/wiki/tiki-index.php) - Ambisonic Toolkit for Reaper and SuperCollider.
 + [sonic architecture](http://www.sonicarchitecture.de/en/index_practice.html) - resources for ambisonics in Csound and blue environment from Jan Jacob Hofmann - see his 'practice' section.
++ [ambdec](http://kokkinizita.linuxaudio.org/linuxaudio/downloads/ambdec-manual.pdf) - manual for 1st and 2nd order ambisonics on Fons Adriaensen [page](http://kokkinizita.linuxaudio.org/linuxaudio/)
+
