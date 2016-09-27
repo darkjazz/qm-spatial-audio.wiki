@@ -1,6 +1,5 @@
 ### hardware 
 * speakers configuration design
- * [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
 * routing
 * history of speakers in space
 
@@ -9,3 +8,4 @@
 + [Future spatial audio : Subjective evaluation of 3D surround systems](http://usir.salford.ac.uk/34100/1/P%20Power_Thesis_Final.pdf) PhD Thesis by Paul Power, University of Salford - Good run down of higher order ambisonics with height and irregular layouts in literature review. Experimental setups include speaker configurations.
 
 ### links
+* [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
