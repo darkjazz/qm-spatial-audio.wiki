@@ -13,4 +13,5 @@ Some free resources from around the web for doing spatial audio:
 + [AmbDec](http://kokkinizita.linuxaudio.org/linuxaudio/downloads/ambdec-manual.pdf) - manual for 1st and 2nd order ambisonics on Fons Adriaensen [page](http://kokkinizita.linuxaudio.org/linuxaudio/)
 + [iannix](http://www.iannix.org/en/download-iannix/) - a graphical open source sequencer for digital art. It requires sound making software or hardware connected to the sequencer. The sequencer sends instructions (e.g.OSC) and allows to create 2D and 3D scores programming the behaviour of sliders and triggers.
 + [Zirkonium](http://zkm.de/en/institutes-research-centers/zkm-institute-for-music-and-acoustics/software/zirkonium) - tool from zkm to spatialise music.
-
++ [NPM](https://www.npmjs.com/package/ambisonics) - web audio classes for Ambisonic processing FOA and HOA.
++ [omnitone] (https://github.com/GoogleChrome/omnitone) - spatial audio on the web - by google.
