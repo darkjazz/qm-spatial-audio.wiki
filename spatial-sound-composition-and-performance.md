@@ -1,6 +1,6 @@
 ### hardware 
 * speakers configuration design
-+*  [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
+* [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
 * routing
 * history of speakers in space
 
