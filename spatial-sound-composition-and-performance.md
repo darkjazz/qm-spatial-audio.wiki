@@ -1,10 +1,8 @@
 ### hardware 
-+ speakers configuration design
-
-++ [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
-
-+ routing
-+ history of speakers in space
+* speakers configuration design
+**  [Wikipedia Ambisonic reproduction systems](https://en.wikipedia.org/wiki/Ambisonic_reproduction_systems)
+* routing
+* history of speakers in space
 
 ### books and papers
 + [Spatial Audio](https://books.google.co.uk/books/about/Spatial_Audio.html?id=xj5AIGmS-RcC&redir_esc=y) by Francis Rumsey
